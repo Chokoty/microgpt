@@ -1,0 +1,17 @@
+# 학습 결과물 (재생성 가능)
+model.json
+tokenizer.json
+
+# 데이터 (자동 다운로드됨)
+input.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
